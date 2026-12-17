@@ -35,6 +35,7 @@ def write_entry(entry):
     ) as output_file:
         output_file.write(entry)
         temp_path = output_file.name
+    os.chmod(temp_path, 0o644)
     os.replace(temp_path, OUTPUT_PATH)
 
 

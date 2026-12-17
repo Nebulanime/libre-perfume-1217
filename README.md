@@ -4,7 +4,7 @@
 [![Current rank](https://make.fun/badge/u-goldbars-kitchen-perfumery-an-inspired-by-libre-d56d791e/Nebulanime/libre-perfume-1217/rank.svg)](https://make.fun/bounty/u-goldbars-kitchen-perfumery-an-inspired-by-libre-d56d791e)
 [![Bounty reward](https://make.fun/badge/u-goldbars-kitchen-perfumery-an-inspired-by-libre-d56d791e/Nebulanime/libre-perfume-1217/reward.svg)](https://make.fun/bounty/u-goldbars-kitchen-perfumery-an-inspired-by-libre-d56d791e)
 
-A beginner-friendly DIY perfume inspired by Libre's public notes. The blend layers top, heart, and base accords, with guidance for mixing, maceration, and patch testing.
+A beginner-friendly DIY perfume inspired by Libre's public note profile. It layers top, heart, and base accords, with clear guidance on mixing, resting, and patch testing.
 
 ```text
 Libre-inspired kitchen perfume, 30 g bottle (original blend)
